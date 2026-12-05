@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Axis Kuhlii OS — Rare by Nature. Open by Design.</title>
+  <meta name="description" content="Independent Android 17 Custom ROM project inspired by the Bawean Deer (Axis kuhlii). Minimalist, predictable, SELinux enforcing, and open-source." />
+  <link rel="icon" type="image/svg+xml" href="assets/axis_kuhlii_favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-row">
+      <a href="#top" class="brand-lockup" aria-label="Axis Kuhlii Home">
+        <img id="nav-logo" src="assets/axis_kuhlii_logo_light.svg" alt="Axis Kuhlii" height="36" />
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#architecture">Architecture</a>
+        <a href="#devices">Devices &amp; OTA</a>
+        <a href="#maintain">Maintainership</a>
+        <a href="https://github.com/axiskuhlii" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="theme-toggle" type="button" class="theme-btn" aria-label="Toggle color theme">Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">ANDROID 17 · AK-17.0 · APACHE-2.0</p>
+          <h1>Rare by Nature.<br />Open by Design.</h1>
+          <p class="lead">
+            <strong>Axis Kuhlii OS</strong> is an independent Android Open Source Project (AOSP) initiative focused on clean engineering, strict SELinux enforcing boundaries, restrained customization, and zero telemetry.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#devices">Check Device Status</a>
+            <a class="btn btn-outline" href="https://github.com/axiskuhlii/axis_kuhlii_documentation" target="_blank" rel="noopener noreferrer">Read Documentation</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <img src="assets/axis_kuhlii_monogram_ak.svg" alt="AK Monogram" class="hero-monogram" />
+          <div class="meta-list">
+            <div><span>Target Base</span><strong>Android 17 (cp2a)</strong></div>
+            <div><span>Security Mode</span><strong>SELinux Enforcing</strong></div>
+            <div><span>Public Releases</span><strong>Pending Hardware Compile</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">SYSTEM DESIGN</p>
+          <h2>Clean boundaries from manifest to SystemUI</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Minimal Manifest &amp; Vendor</h3>
+            <p>Tracked upstream AOSP base (<code>axis_kuhlii_manifest</code>) paired with modular vendor layers (<code>axis_kuhlii_vendor</code>), RRO overlays, OLED boot animation, and <code>axis_kuhlii_prop</code> sepolicy.</p>
+          </article>
+          <article class="card">
+            <h3>Kuhlii Settings</h3>
+            <p>Dedicated companion app (<code>dev.axiskuhlii.settings</code>) presenting curated, bounded status bar, Quick Settings grid, and accent controls without bloating stock frameworks.</p>
+          </article>
+          <article class="card">
+            <h3>Verified OTA Pipeline</h3>
+            <p><code>KuhliiUpdater</code> validates HTTPS endpoints, 64-character SHA-256 package digests, and blocks <code>test-keys</code> metadata prior to staging any update.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="devices" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">DEVICES &amp; OTA FEED</p>
+          <h2>Verified hardware status</h2>
+          <p class="subcopy">Metadata loaded directly from <code>./ota/devices.json</code>. Planned or bring-up targets are never listed with synthetic binaries.</p>
+        </div>
+        <div id="device-list" class="device-grid" aria-live="polite">
+          <p class="loading-note">Loading OTA device directory...</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="maintain" class="section">
+      <div class="container split-band">
+        <div>
+          <p class="eyebrow">ECOSYSTEM &amp; SIGNING</p>
+          <h2>Open governance &amp; reproducible releases</h2>
+          <p class="subcopy">Every official device target must provide compilable GPL-2.0 kernel source, documented vendor extraction, SELinux enforcing operation, and offline signed release ZIPs verified via SHA-256.</p>
+        </div>
+        <div class="band-actions">
+          <a class="btn btn-primary" href="https://github.com/axiskuhlii/.github/blob/master/ISSUE_TEMPLATE/maintainer_application.yml" target="_blank" rel="noopener noreferrer">Maintainer Requirements</a>
+          <a class="btn btn-outline" href="https://github.com/axiskuhlii/axis_kuhlii_documentation/blob/master/SIGNING_GUIDE.md" target="_blank" rel="noopener noreferrer">Release Signing Guide</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>Axis Kuhlii — Independent Android Custom ROM Software Project · Inspired by the Bawean Deer (<em>Axis kuhlii</em>).</p>
+      <p>Code: Apache-2.0 · Docs: CC BY-SA 4.0 · Brand Marks: CC BY-ND 4.0</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
