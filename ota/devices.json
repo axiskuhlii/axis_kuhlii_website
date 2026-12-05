@@ -9,7 +9,7 @@
       "android_version": "17",
       "branch": "ak-17.0",
       "status": "bring-up",
-      "maintainer": "[TBD]",
+      "maintainer": "@rasvanjaya21",
       "device_tree_url": "https://github.com/axiskuhlii/device_xiaomi_ginkgo",
       "ota_manifest_path": null,
       "notes": "Initial hardware bring-up target. No public ROM zip released yet."
