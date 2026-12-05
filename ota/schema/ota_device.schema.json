@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Axis Kuhlii Device OTA Manifest",
+  "type": "object",
+  "required": [
+    "device",
+    "version",
+    "build_timestamp",
+    "build_type",
+    "download_url",
+    "sha256",
+    "size_bytes",
+    "changelog_url"
+  ],
+  "properties": {
+    "device": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "version": { "type": "string", "minLength": 3 },
+    "build_timestamp": { "type": "integer", "minimum": 1 },
+    "build_type": { "type": "string", "enum": ["OFFICIAL", "RELEASE", "NIGHTLY"] },
+    "download_url": { "type": "string", "pattern": "^https://" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "size_bytes": { "type": "integer", "minimum": 1 },
+    "changelog_url": { "type": "string", "pattern": "^https://" }
+  },
+  "additionalProperties": false
+}

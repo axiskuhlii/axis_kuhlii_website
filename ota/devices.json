@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-06T00:00:00Z",
+  "devices": [
+    {
+      "codename": "ginkgo",
+      "oem": "Xiaomi",
+      "model": "Redmi Note 8",
+      "android_version": "17",
+      "branch": "ak-17.0",
+      "status": "bring-up",
+      "maintainer": "[TBD]",
+      "device_tree_url": "https://github.com/axiskuhlii/device_xiaomi_ginkgo",
+      "ota_manifest_path": null,
+      "notes": "Initial hardware bring-up target. No public ROM zip released yet."
+    }
+  ]
+}
