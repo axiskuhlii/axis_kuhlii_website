@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Axis Kuhlii Favicon">
+  <title>Axis Kuhlii Favicon</title>
+  <rect width="32" height="32" rx="7" fill="#121614"/>
+  <g transform="translate(2.56, 2.2) scale(0.105)">
+    <g fill="none" stroke="#C8A45D" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 110 100 L 94 74 L 68 48 L 82 24"/>
+      <path d="M 94 74 L 106 50"/>
+      <path d="M 146 100 L 162 74 L 188 48 L 174 24"/>
+      <path d="M 162 74 L 150 50"/>
+    </g>
+    <g fill="#F4F1EA">
+      <polygon points="96,120 52,102 44,118 86,138"/>
+      <polygon points="160,120 204,102 212,118 170,138"/>
+    </g>
+    <polygon fill="#F4F1EA" points="108,108 148,108 162,148 142,208 128,224 114,208 94,148"/>
+    <polygon fill="#C8A45D" points="128,122 135,148 128,176 121,148"/>
+    <polygon fill="#121614" points="122,204 134,204 128,214"/>
+  </g>
+</svg>

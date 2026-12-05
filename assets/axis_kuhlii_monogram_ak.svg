@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Axis Kuhlii AK Monogram">
+  <title>Axis Kuhlii AK Monogram (Josefin Sans)</title>
+  <clipPath id="ak_k_main"><polygon points="150.09,-122.77 240.96,-122.77 240.96,-68.98 169.87,-60.68 157.32,-49.79 150.09,-43.32"/></clipPath>
+  <g transform="translate(36.06, 182.78) scale(0.8378)">
+    <path fill="#121614" d="M3.51 0 51.22 -112.15H52.23L99.94 0H80.1L46.55 -85.17L58.93 -93.48L20.5 0ZM33.46 -40.03H70.34L76.25 -25.35H28.27Z"/>
+    <path fill="#1E4D3B" d="M149.76 -66.42 149.26 -61.04 151.67 -64.34 192.12 -107.77H214.39L169.84 -60.67L215.96 0H194.15L157.26 -49.76L149.72 -42.39L149.76 0H132.31V-107.77H149.76Z"/>
+    <path fill="#C8A45D" clip-path="url(#ak_k_main)" d="M149.76 -66.42 149.26 -61.04 151.67 -64.34 192.12 -107.77H214.39L169.84 -60.67L215.96 0H194.15L157.26 -49.76L149.72 -42.39L149.76 0H132.31V-107.77H149.76Z"/>
+    <path fill="none" stroke="#C8A45D" stroke-width="8.5" stroke-linecap="round" d="M 180.83 -84.06 L 177.83 -125.77"/>
+  </g>
+</svg>
